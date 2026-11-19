@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "project": "Euclid Q1 VIS PSF and Astrometry Audit",
+  "repository": "https://github.com/Biswajit1999/euclid-star-shapes",
+  "files": [
+    {
+      "label": "Provenance",
+      "path": "data/provenance.yml",
+      "role": "Data and provenance",
+      "bytes": 578,
+      "sha256": "520a39bf5173719b03eee22c4108ff6ebb6d04122ffe90b6c099d24a1f1aa386",
+      "hash_basis": "LF-normalised text",
+      "format": "YML"
+    },
+    {
+      "label": "Source catalog",
+      "path": "data/source_catalog.csv",
+      "role": "Data and provenance",
+      "bytes": 2854,
+      "sha256": "ad9719040f9e2d634b196f85e6fbf100cfcfa64d4979f98df4bbd73c2f2e843a",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 15,
+      "columns": 10,
+      "headers": [
+        "object_id",
+        "product_id",
+        "ra",
+        "dec",
+        "fwhm_catalog",
+        "ellipticity_catalog",
+        "mag_stargal_sep"
+      ],
+      "preview": [
+        [
+          "-591909355513675315",
+          "euclid_q1_vis_-591909355513675315",
+          "59.19093550417014",
+          "-51.36753159483433",
+          "1.3709408044815063",
+          "0.010175353847444057",
+          "22.10126304626465"
+        ],
+        [
+          "-591887684513902620",
+          "euclid_q1_vis_-591887684513902620",
+          "59.18876841520466",
+          "-51.39026200569145",
+          "1.4286115169525146",
+          "0.009992005303502083",
+          "20.682605743408203"
+        ],
+        [
+          "-591877260513285434",
+          "euclid_q1_vis_-591877260513285434",
+          "59.18772608506946",
+          "-51.32854346969161",
+          "1.312811017036438",
+          "0.03745177015662193",
+          "23.0674991607666"
+        ],
+        [
+          "-591876940513167574",
+          "euclid_q1_vis_-591876940513167574",
+          "59.18769406865614",
+          "-51.31675741702519",
+          "1.363433599472046",
+          "0.003261878155171871",
+          "21.806116104125977"
+        ]
+      ]
+    },
+    {
+      "label": "Manifest",
+      "path": "data/manifest.csv",
+      "role": "Data and provenance",
+      "bytes": 8815,
+      "sha256": "977651bf65b20ebfd3ed463382033fc640219986bbd31f9ac70028f348dd997c",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+        "product_id",
+        "source",
+        "source_url",
+        "retrieved_utc",
+        "sha256",
+        "file_size_bytes",
+        "selection_reason"
+      ],
+      "preview": [
+        [
+          "euclid_q1_vis_-591909355513675315",
+          "IRSA/Euclid-Q1",
+          "https://irsa.ipac.caltech.edu",
+          "2026-07-13T21:42:18.360141+00:00",
+          "074f712c12d88e1a8ad9af634ba6c533e0584605ce19b3f604b6d737fab3d0e3",
+          "486739",
+          "deterministic point-like source sample (point_like_prob>0.8, vis_det=1, spurious_flag=0, 0<fwhm<2 arcsec) from tiles (102018211..."
+        ],
+        [
+          "euclid_q1_vis_-591887684513902620",
+          "IRSA/Euclid-Q1",
+          "https://irsa.ipac.caltech.edu",
+          "2026-07-13T21:42:18.360141+00:00",
+          "de3444862d36f0e05d6ef7bc1b78db5d48f4af45e9127191fa334cb0448b3ad7",
+          "487473",
+          "deterministic point-like source sample (point_like_prob>0.8, vis_det=1, spurious_flag=0, 0<fwhm<2 arcsec) from tiles (102018211..."
+        ],
+        [
+          "euclid_q1_vis_-591877260513285434",
+          "IRSA/Euclid-Q1",
+          "https://irsa.ipac.caltech.edu",
+          "2026-07-13T21:42:18.360141+00:00",
+          "191cd9d7b7046aade97d68335092172726995b79d4626387e54199e0b2158d6d",
+          "487119",
+          "deterministic point-like source sample (point_like_prob>0.8, vis_det=1, spurious_flag=0, 0<fwhm<2 arcsec) from tiles (102018211..."
+        ],
+        [
+          "euclid_q1_vis_-591876940513167574",
+          "IRSA/Euclid-Q1",
+          "https://irsa.ipac.caltech.edu",
+          "2026-07-13T21:42:18.360141+00:00",
+          "2d618a1e806761ae46e2c918e7fdd9dafc1dccdda5b94439838ce632707c1be7",
+          "486968",
+          "deterministic point-like source sample (point_like_prob>0.8, vis_det=1, spurious_flag=0, 0<fwhm<2 arcsec) from tiles (102018211..."
+        ]
+      ]
+    },
+    {
+      "label": "Research reference",
+      "path": "data/research-reference.json",
+      "role": "Data and provenance",
+      "bytes": 706,
+      "sha256": "b6202b9a3b155dec344485df499cc825323f781f5294633370b4ae244d7523ea",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "title",
+        "description",
+        "equations",
+        "references",
+        "anchors"
+      ],
+      "arrays": {
+        "equations": 3,
+        "references": 1,
+        "anchors": 3
+      }
+    },
+    {
+      "label": "Demo",
+      "path": "data/example/demo.csv",
+      "role": "Data and provenance",
+      "bytes": 80,
+      "sha256": "2231cd2f44a7854fefcb8da60f527333a903c9c7a75fbd9154fdde13de699305",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 5,
+      "columns": 3,
+      "headers": [
+        "x",
+        "value",
+        "uncertainty"
+      ],
+      "preview": [
+        [
+          "0",
+          "0.10",
+          "0.02"
+        ],
+        [
+          "1",
+          "0.18",
+          "0.03"
+        ],
+        [
+          "2",
+          "0.14",
+          "0.02"
+        ],
+        [
+          "3",
+          "0.24",
+          "0.04"
+        ]
+      ]
+    },
+    {
+      "label": "Summary",
+      "path": "results/catalog-robustness/summary.json",
+      "role": "Tables and numerical results",
+      "bytes": 1360,
+      "sha256": "6551491f34761e68637c23e7a00a4ac7f6857cbcf6337e22e856019d946b65f9",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "data_kind",
+        "fwhm_bootstrap",
+        "ellipticity_bootstrap",
+        "magnitude_trends",
+        "limitations"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Fig06 injection recovery",
+      "path": "figures/fig06_injection_recovery.json",
+      "role": "Tables and numerical results",
+      "bytes": 281,
+      "sha256": "304cffa81e0f1dcb5a2c1e21a8dbf8d604975a457ab574665567532d159a32fc",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "figure",
+        "data_kind",
+        "sample_size",
+        "units",
+        "git_commit",
+        "config_sha256",
+        "package_version"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Selection sensitivity",
+      "path": "results/catalog-robustness/selection_sensitivity.csv",
+      "role": "Tables and numerical results",
+      "bytes": 261,
+      "sha256": "4efff5be8908c2109771a91d5937b1e4791e4a854d7e809f36667353177f551f",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 4,
+      "columns": 4,
+      "headers": [
+        "point_like_probability_min",
+        "n",
+        "median_fwhm_catalog_px",
+        "median_ellipticity_catalog"
+      ],
+      "preview": [
+        [
+          "0.8",
+          "15",
+          "1.3640648126602173",
+          "0.0308866985142231"
+        ],
+        [
+          "0.9",
+          "10",
+          "1.3650602102279663",
+          "0.0296540157869458"
+        ],
+        [
+          "0.95",
+          "3",
+          "1.4308326244354248",
+          "0.0587090291082859"
+        ],
+        [
+          "0.99",
+          "2",
+          "1.4515758752822876",
+          "0.043565181083977195"
+        ]
+      ]
+    },
+    {
+      "label": "Fig01 vis cutouts",
+      "path": "figures/fig01_vis_cutouts.json",
+      "role": "Tables and numerical results",
+      "bytes": 283,
+      "sha256": "00034ecc95b752ad76cd9621596ee6749c77955447c3dbbc26aa6a543c3212b9",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "figure",
+        "data_kind",
+        "sample_size",
+        "units",
+        "git_commit",
+        "config_sha256",
+        "package_version"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Fig02 fwhm ellipticity distributions",
+      "path": "figures/fig02_fwhm_ellipticity_distributions.json",
+      "role": "Tables and numerical results",
+      "bytes": 319,
+      "sha256": "7ad291a2fd31e1d8a457bec896c6f8da3ad7d2e5488488f6ea0b83bb4cf679eb",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "figure",
+        "data_kind",
+        "sample_size",
+        "units",
+        "git_commit",
+        "config_sha256",
+        "package_version"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Fig03 spatial maps",
+      "path": "figures/fig03_spatial_maps.json",
+      "role": "Tables and numerical results",
+      "bytes": 285,
+      "sha256": "5eaaee6b63bdd5ff0ca7138bb29c68dd2088775cc03e29b386c6b97a5c664c98",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "figure",
+        "data_kind",
+        "sample_size",
+        "units",
+        "git_commit",
+        "config_sha256",
+        "package_version"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Fig06 injection recovery",
+      "path": "figures/fig06_injection_recovery.png",
+      "role": "Figures",
+      "bytes": 120957,
+      "sha256": "89e6cbc538211fd4e1e1827a17c1c39a67a6f431bce2eebf1bd0423209b89eff",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Catalog robustness",
+      "path": "results/catalog-robustness/catalog_robustness.png",
+      "role": "Figures",
+      "bytes": 183042,
+      "sha256": "2b9177aa5d421949408a60cbb64806c2d58a4334b1d31c8a0766155229f1444e",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Fig00 smoke test",
+      "path": "figures/fig00_smoke_test.png",
+      "role": "Figures",
+      "bytes": 162576,
+      "sha256": "49f3cb484ad3d63881c0c176c7fc82cb9d37004bfd8bae62c8a3600aa3a0c439",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Fig01 vis cutouts",
+      "path": "figures/fig01_vis_cutouts.png",
+      "role": "Figures",
+      "bytes": 272082,
+      "sha256": "f402e04acc82d6c08e829f4c656a3a88705870d6e06fb5d4e699199ac5f8ea1e",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    }
+  ]
+}

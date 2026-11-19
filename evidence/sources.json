@@ -1,0 +1,81 @@
+{
+  "project": "Euclid Q1 VIS PSF and Astrometry Audit",
+  "repository": "https://github.com/Biswajit1999/euclid-star-shapes",
+  "files": [
+    {
+      "label": "Provenance",
+      "path": "data/provenance.yml",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Source catalog",
+      "path": "data/source_catalog.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Manifest",
+      "path": "data/manifest.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Research reference",
+      "path": "data/research-reference.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Demo",
+      "path": "data/example/demo.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Summary",
+      "path": "results/catalog-robustness/summary.json",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Fig06 injection recovery",
+      "path": "figures/fig06_injection_recovery.json",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Selection sensitivity",
+      "path": "results/catalog-robustness/selection_sensitivity.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Fig01 vis cutouts",
+      "path": "figures/fig01_vis_cutouts.json",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Fig02 fwhm ellipticity distributions",
+      "path": "figures/fig02_fwhm_ellipticity_distributions.json",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Fig03 spatial maps",
+      "path": "figures/fig03_spatial_maps.json",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Fig06 injection recovery",
+      "path": "figures/fig06_injection_recovery.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Catalog robustness",
+      "path": "results/catalog-robustness/catalog_robustness.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Fig00 smoke test",
+      "path": "figures/fig00_smoke_test.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Fig01 vis cutouts",
+      "path": "figures/fig01_vis_cutouts.png",
+      "role": "Figures"
+    }
+  ]
+}
