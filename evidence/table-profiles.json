@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "project": "Euclid Q1 VIS PSF and Astrometry Audit",
+  "tables": [
+    {
+      "path": "data/source_catalog.csv",
+      "label": "Source catalog",
+      "role": "Data and provenance",
+      "rows": 15,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "object_id",
+          "blank": 0,
+          "text": 0,
+          "finite": 15,
+          "nonfinite": 0,
+          "minimum": -5.919093555136753e+17,
+          "maximum": -5.917847635136982e+17
+        },
+        {
+          "name": "product_id",
+          "blank": 0,
+          "text": 15,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "ra",
+          "blank": 0,
+          "text": 0,
+          "finite": 15,
+          "nonfinite": 0,
+          "minimum": 59.17847631510483,
+          "maximum": 59.19093550417014
+        },
+        {
+          "name": "dec",
+          "blank": 0,
+          "text": 0,
+          "finite": 15,
+          "nonfinite": 0,
+          "minimum": -51.444183871025295,
+          "maximum": -51.24584690338726
+        },
+        {
+          "name": "fwhm_catalog",
+          "blank": 0,
+          "text": 0,
+          "finite": 15,
+          "nonfinite": 0,
+          "minimum": 1.288105845451355,
+          "maximum": 1.4723191261291504
+        },
+        {
+          "name": "ellipticity_catalog",
+          "blank": 0,
+          "text": 0,
+          "finite": 15,
+          "nonfinite": 0,
+          "minimum": 0.003261878155171871,
+          "maximum": 0.08234801143407822
+        },
+        {
+          "name": "mag_stargal_sep",
+          "blank": 0,
+          "text": 0,
+          "finite": 15,
+          "nonfinite": 0,
+          "minimum": 17.965288162231445,
+          "maximum": 23.92494773864746
+        },
+        {
+          "name": "point_like_prob",
+          "blank": 0,
+          "text": 0,
+          "finite": 15,
+          "nonfinite": 0,
+          "minimum": 0.8120879530906677,
+          "maximum": 0.9998902678489685
+        },
+        {
+          "name": "gaia_id",
+          "blank": 11,
+          "text": 0,
+          "finite": 4,
+          "nonfinite": 0,
+          "minimum": 4.82879380203815e+18,
+          "maximum": 4.828794278778762e+18
+        },
+        {
+          "name": "tileid",
+          "blank": 0,
+          "text": 0,
+          "finite": 15,
+          "nonfinite": 0,
+          "minimum": 102018212.0,
+          "maximum": 102018212.0
+        }
+      ]
+    },
+    {
+      "path": "data/manifest.csv",
+      "label": "Manifest",
+      "role": "Data and provenance",
+      "rows": 15,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "product_id",
+          "blank": 0,
+          "text": 15,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "source",
+          "blank": 0,
+          "text": 15,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "source_url",
+          "blank": 0,
+          "text": 15,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "retrieved_utc",
+          "blank": 0,
+          "text": 15,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "sha256",
+          "blank": 0,
+          "text": 15,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "file_size_bytes",
+          "blank": 0,
+          "text": 0,
+          "finite": 15,
+          "nonfinite": 0,
+          "minimum": 486442.0,
+          "maximum": 487735.0
+        },
+        {
+          "name": "selection_reason",
+          "blank": 0,
+          "text": 15,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "licence_or_terms",
+          "blank": 0,
+          "text": 15,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    },
+    {
+      "path": "data/example/demo.csv",
+      "label": "Demo",
+      "role": "Data and provenance",
+      "rows": 5,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "x",
+          "blank": 0,
+          "text": 0,
+          "finite": 5,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 4.0
+        },
+        {
+          "name": "value",
+          "blank": 0,
+          "text": 0,
+          "finite": 5,
+          "nonfinite": 0,
+          "minimum": 0.1,
+          "maximum": 0.24
+        },
+        {
+          "name": "uncertainty",
+          "blank": 0,
+          "text": 0,
+          "finite": 5,
+          "nonfinite": 0,
+          "minimum": 0.02,
+          "maximum": 0.04
+        }
+      ]
+    },
+    {
+      "path": "results/catalog-robustness/selection_sensitivity.csv",
+      "label": "Selection sensitivity",
+      "role": "Tables and numerical results",
+      "rows": 4,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "point_like_probability_min",
+          "blank": 0,
+          "text": 0,
+          "finite": 4,
+          "nonfinite": 0,
+          "minimum": 0.8,
+          "maximum": 0.99
+        },
+        {
+          "name": "n",
+          "blank": 0,
+          "text": 0,
+          "finite": 4,
+          "nonfinite": 0,
+          "minimum": 2.0,
+          "maximum": 15.0
+        },
+        {
+          "name": "median_fwhm_catalog_px",
+          "blank": 0,
+          "text": 0,
+          "finite": 4,
+          "nonfinite": 0,
+          "minimum": 1.3640648126602173,
+          "maximum": 1.4515758752822876
+        },
+        {
+          "name": "median_ellipticity_catalog",
+          "blank": 0,
+          "text": 0,
+          "finite": 4,
+          "nonfinite": 0,
+          "minimum": 0.0296540157869458,
+          "maximum": 0.0587090291082859
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}
